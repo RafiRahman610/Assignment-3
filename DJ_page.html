@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DJ page | Social Logos</title>
+  <link rel="stylesheet" href="DJ.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">🎧</div>
+  <div class="station-name">Social Logos</div>
+  <nav class="nav">
+    <a href="#">Home</a>
+    <a href="#time-slot">Select Time-Slot</a>
+    <a href="#search">Search Playlists</a>
+
+    <!-- Inline Event Handler Example -->
+    <select class="dj-select" onchange="alert('Role selected: ' + this.value)">
+      <option>DJ</option>
+      <option>Manager</option>
+      <option>Producer</option>
+    </select>
+  </nav>
+</header>
+
+<section id="time-slot" class="section">
+  <h2>Select Time-slot for Playlist</h2>
+
+  <form class="time-form">
+    <div class="form-grid">
+
+      <div class="form-left">
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="start">Timeslot:</label>
+        <input type="time" id="start" name="start" required>
+        <span>to</span>
+        <input type="time" id="end" name="end" required>
+
+        <button type="button" id="saveTimeslotBtn" style="margin-top: 10px;">Save Timeslot</button>
+      </div>
+
+      <div class="playlist-box">
+        <h3>Assigned Playlist</h3>
+        <table>
+          <thead>
+            <tr><th>Song</th><th>Artist</th></tr>
+          </thead>
+          <tbody id="assignedPlaylist">
+            <tr><td>22</td><td>Polo J</td></tr>
+            <tr><td>Summer</td><td>pauleen</td></tr>
+            <tr><td>Call me sometimes</td><td>Carly bae</td></tr>
+            <tr><td>californian grills</td><td>Patie Kerry</td></tr>
+            <tr><td>Gangdumb steal</td><td>PSL</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </form>
+
+  <a href="#" class="back-top">Back to Top</a>
+</section>
+
+<section id="search" class="section">
+  <h2>Search Playlists</h2>
+
+  <form class="search-form">
+    <label for="searchInput">Search:</label>
+    <input type="text" id="searchInput" placeholder="Enter keyword..." required>
+
+    <h3>Results</h3>
+    <table class="results-table">
+      <thead>
+        <tr><th>Song</th><th>Artist</th><th>Action</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Song 1</td><td>Artist 1</td><td><button onclick="selectSongInline(this)">Select</button></td></tr>
+        <tr><td>Song 2</td><td>Artist 2</td><td><button onclick="selectSongInline(this)">Select</button></td></tr>
+        <tr><td>Song 3</td><td>Artist 3</td><td><button onclick="selectSongInline(this)">Select</button></td></tr>
+        <tr><td>Song 4</td><td>Artist 4</td><td><button onclick="selectSongInline(this)">Select</button></td></tr>
+        <tr><td>Song 5</td><td>Artist 5</td><td><button onclick="selectSongInline(this)">Select</button></td></tr>
+      </tbody>
+    </table>
+
+    <div class="time-slot-add">
+      <label for="timeStart">Timeslot:</label>
+      <input type="time" id="timeStart" required>
+      <span>to</span>
+      <input type="time" id="timeEnd" required>
+
+      <!-- Event Listener will handle this -->
+      <button type="submit" id="addPlaylistBtn">Add to Current Playlist</button>
+    </div>
+  </form>
+
+  <a href="#" class="back-top">Back to Top</a>
+</section>
+
+<footer class="footer">
+  <div class="footer-left">Social Logos</div>
+  <div class="footer-center">Social logos</div>
+  <div class="footer-right">Copyright © 2025</div>
+</footer>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>

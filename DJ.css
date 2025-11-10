@@ -1,0 +1,136 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fafafa;
+  color: #333;
+}
+
+h2, h3 {
+  color: #222;
+}
+
+
+.header {
+  display: grid;
+  grid-template-columns: 120px 1fr 1fr;
+  align-items: center;
+  background-color: #2a2a72;
+  color: white;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+.station-name {
+  font-size: 1.5em;
+  text-align: center;
+}
+
+.nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  background: #4040a1;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+.nav a:hover {
+  background: #5757c5;
+}
+
+.dj-select {
+  background: white;
+  color: #2a2a72;
+  border-radius: 5px;
+  padding: 4px;
+}
+
+
+.section {
+  margin: 20px;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background-color: white;
+}
+
+
+.form-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.form-left label, .form-left input {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.playlist-box {
+  flex: 1;
+  min-width: 250px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+
+.search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.results-table button {
+  background: #2a2a72;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.results-table button:hover {
+  background: #5757c5;
+}
+
+.time-slot-add {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  background-color: #2a2a72;
+  color: white;
+  padding: 10px 20px;
+}
+
+
+.back-top {
+  display: block;
+  margin-top: 10px;
+  text-align: left;
+  font-size: 0.9em;
+  text-decoration: none;
+  color: #2a2a72;
+}
